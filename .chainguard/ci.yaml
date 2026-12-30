@@ -1,0 +1,6 @@
+version: 1
+environment:
+  packages: [python-3.13]
+checks:
+  insecure-defaults:
+    cmd: python3 guard.py
