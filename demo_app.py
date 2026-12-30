@@ -1,2 +1,2 @@
-DEBUG = true
+DEBUG = False
 ALLOWED_HOSTS = ['*']
